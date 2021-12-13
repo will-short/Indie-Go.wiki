@@ -17,3 +17,8 @@
 
 # 6. Categories/Tags (Bonus)
 * Tags can be added or removed from game listings by owner
+
+
+# 7. Profiles (Bonus)
+* Profile will display users name, username, profile image
+* Profile can update display users name, username, profile image (Owner)
