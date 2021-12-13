@@ -2,11 +2,11 @@
 * Logged in users can create, edit and delete their own indie game listings
 * Any user can browse created game listings
 
-# 2. Shopping Cart (CRUD)
+# 2. Shopping Cart
 * Logged in users can create, edit, delete and checkout with their cart
 * Logged in users can Add and Remove games to the cart
 
-# 3. Reviews
+# 3. Reviews (CRUD)
 * Logged in users can create, edit and delete their own reviews on games
 
 # 4. Search
