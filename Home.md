@@ -5,7 +5,7 @@ Discord clone!
 
 Click above to checkout Indie-Go on heroku
 
-# [Features List](https://github.com/nummyrice/discord-clone/wiki/Features-List)
+# [Features List](https://github.com/will-short/Indie-Go/wiki/Features-List)
 
 A list of the minimum viable product features for Indie-Go
 
