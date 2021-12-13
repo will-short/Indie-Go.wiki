@@ -13,6 +13,6 @@ A list of the minimum viable product features for Indie-Go
 
 Schema of the PostgresQL database
 
-# [User Stories](https://github.com/nummyrice/Harmony-discord-clone/wiki/User-Stories)
+# [User Stories](https://github.com/will-short/Indie-Go/wiki/User-Stories)
 
 User Stories for this project
