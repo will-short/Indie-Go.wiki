@@ -9,7 +9,7 @@ Click above to checkout Indie-Go on heroku
 
 A list of the minimum viable product features for Indie-Go
 
-# [Database Schema](https://github.com/nummyrice/Harmony-discord-clone/wiki/Database-Schema)
+# [Database Schema](https://github.com/will-short/Indie-Go/wiki/Database-Schema)
 
 Schema of the PostgresQL database
 
