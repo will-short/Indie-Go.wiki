@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://dbdiagram.io/d/61b7ad628c901501c0ee8a43" target="_blank"><img src="(https://user-images.githubusercontent.com/16979047/145889022-8075a4e7-9cd2-4c43-9f4c-9ae5a1ae26df.png"
+  <a href="https://dbdiagram.io/d/61b7ad628c901501c0ee8a43" target="_blank"><img src="https://user-images.githubusercontent.com/16979047/145889022-8075a4e7-9cd2-4c43-9f4c-9ae5a1ae26df.png"
   alt="Database Scheme"/></a>
   <br>
   <em>(Click on image for link to dbdiagram.io) </em>
