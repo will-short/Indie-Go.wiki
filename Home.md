@@ -16,3 +16,7 @@ Schema of the PostgresQL database
 # [User Stories](https://github.com/will-short/Indie-Go/wiki/User-Stories)
 
 User Stories for this project
+
+# [Wire Frames](https://github.com/will-short/Indie-Go/wiki/Wire-Frames)
+
+Wire Frames for this project
