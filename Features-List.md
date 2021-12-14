@@ -3,7 +3,7 @@
 * Any user can browse created game listings
 
 # 2. Shopping Cart
-* Logged in users can create, edit, delete and checkout with their cart
+* Logged in users can edit and checkout with their cart
 * Logged in users can Add and Remove games to the cart
 
 # 3. Reviews (CRUD)
