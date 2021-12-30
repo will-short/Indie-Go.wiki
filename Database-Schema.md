@@ -36,32 +36,16 @@
 * `owner_id` references `Users` table
 
 
-### Favorites
+
+### Cart_listings
 
 | column name | data type | details      |
 |-------------|-----------|--------------|
 | id          | integer   | not null, pk |
-| owner_id    | integer   | not null     |
+| user_id     | integer   | not null     |
 | listing_id  | integer   | not null     |
-| created_at  | timestamp | not null     |
-| updated_at  | timestamp | not null     |
 
-* `owner_id` references `Users` table
-* `listing_id` references `Listings` table
-
-
-
-### Carts
-
-| column name | data type | details      |
-|-------------|-----------|--------------|
-| id          | integer   | not null, pk |
-| owner_id    | integer   | not null     |
-| listing_id  | integer   | not null     |
-| created_at  | timestamp | not null     |
-| updated_at  | timestamp | not null     |
-
-* `owner_id` references `Users` table
+* `user_id` references `Users` table
 * `listing_id` references `Listings` table
 
 
@@ -73,8 +57,6 @@
 | content     | varchar   | not null     |
 | rating      | numeric   | not null     |
 | listing_id  | integer   | not null     |
-| likes       | integer   |              |
-| dislikes    | integer   |              |
 | owner_id    | integer   | not null     |
 | created_at  | timestamp | not null     |
 | updated_at  | timestamp | not null     |
@@ -87,9 +69,19 @@
 | column name | data type | details      |
 |-------------|-----------|--------------|
 | id          | integer   | not null, pk |
-| name        | varchar   | not null     |
+| action      | boolean   |              |
+| adventure   | boolean   |              |
+| rpg         | boolean   |              |
+| mmo         | boolean   |              |
+| casual      | boolean   |              |
+| sports      | boolean   |              |
+| simulation  | boolean   |              |
+| strategy    | boolean   |              |
+| racing      | boolean   |              |
+| rts         | boolean   |              |
+| horror      | boolean   |              |
+| platformer  | boolean   |              |
 | listing_id  | integer   | not null     |
-| created_at  | timestamp | not null     |
-| updated_at  | timestamp | not null     |
+
 
 * `listing_id` references `Listings` table
