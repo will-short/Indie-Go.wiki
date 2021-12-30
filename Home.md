@@ -1,7 +1,7 @@
 # Welcome to the Indie-Go wiki!
 
-Discord clone!
-# [Vist Indie-Go](https://harmony-io.herokuapp.com/login)
+Indie-Go
+# [Vist Indie-Go](https://indie-go.herokuapp.com)
 
 Click above to checkout Indie-Go on heroku
 
