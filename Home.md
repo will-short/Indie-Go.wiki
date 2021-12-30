@@ -1,6 +1,5 @@
 # Welcome to the Indie-Go wiki!
 
-Indie-Go
 # [Vist Indie-Go](https://indie-go.herokuapp.com)
 
 Click above to checkout Indie-Go on heroku
